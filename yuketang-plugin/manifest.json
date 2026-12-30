@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Yuketang Lecture Notes Exporter",
+  "version": "0.1.0",
+  "description": "Export Yuketang lecture notes to Markdown.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.yuketang.cn/v2/web/student-lesson-report/*",
+        "https://www.yuketang.cn/m/v2/lesson/student/*"
+      ],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://www.yuketang.cn/*"
+  ]
+}
